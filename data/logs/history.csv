@@ -1,0 +1,39 @@
+Timestamp,Student Input,Predicted Emotion,Confidence,Selected Model,Gemini Response
+2026-07-15 16:34:04,I cannot understand recursion,Confident,0.9848,BiLSTM,"### ⚡ Masterclass Challenge: Testing Your Limits on **'I cannot understand recursion'** (Offline Fallback)
+
+Excellent! Since you feel confident about **'I cannot understand recursion'**, let's verify your mastery. A senior engineer designs for edge cases.
+
+#### 🛠️ Robustness Checklist:
+- **Edge Cases**: Null values, empty lists, extreme overflow integers.
+- **Concurrency**: Thread safety limits and locks.
+- **Test Suite**: Write 5 different test assertion test-cases using `pytest`.
+"
+2026-07-15 16:45:18,"i am unable to getout from my anger
+",Confused,0.9998,BiLSTM (PyTorch),"### 💡 Conceptual Breakdown: Understanding **'i am unable to getout from my anger'** (Offline Fallback)
+
+It is completely natural to feel confused when tackling this topic! Let's clear the fog using an analogy.
+
+#### 🔍 The Analogy: The Russian Nesting Doll (Matryoshka)
+Think of **'i am unable to getout from my anger'** like a nesting doll. To solve the big puzzle, you open it to find a smaller version of the exact same puzzle inside. You keep opening smaller dolls until you reach the base case—which cannot be opened further. Once you solve that tiny case, you assemble all the dolls back together to complete the puzzle.
+
+#### 🛠️ Step-by-Step Learning Action Items:
+1. **Isolate the Base Case**: Find the simplest input where the problem requires no work.
+2. **Write down the rule**: How do you shrink your problem size by one step?
+3. **Visualize with a diagram**: Trace the call stack on a sheet of paper.
+
+> [!TIP]
+> **Tutor Tip:** Master the base case first. Don't trace all recursion frames in your head."
+2026-07-15 16:52:57,I am fearing for exams,Confused,0.7206,BiLSTM (PyTorch),"### 💡 Conceptual Breakdown: Understanding **'I am fearing for exams'** (Offline Fallback)
+
+It is completely natural to feel confused when tackling this topic! Let's clear the fog using an analogy.
+
+#### 🔍 The Analogy: The Russian Nesting Doll (Matryoshka)
+Think of **'I am fearing for exams'** like a nesting doll. To solve the big puzzle, you open it to find a smaller version of the exact same puzzle inside. You keep opening smaller dolls until you reach the base case—which cannot be opened further. Once you solve that tiny case, you assemble all the dolls back together to complete the puzzle.
+
+#### 🛠️ Step-by-Step Learning Action Items:
+1. **Isolate the Base Case**: Find the simplest input where the problem requires no work.
+2. **Write down the rule**: How do you shrink your problem size by one step?
+3. **Visualize with a diagram**: Trace the call stack on a sheet of paper.
+
+> [!TIP]
+> **Tutor Tip:** Master the base case first. Don't trace all recursion frames in your head."
